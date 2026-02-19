@@ -1,0 +1,10 @@
+[project]
+name = "rf-detr-install"
+version = "0.1.0"
+description = "RF-DETR installation and development environment for chicken detection"
+requires-python = ">=3.10"
+dependencies = [
+    "rfdetr",
+    "rfdetr[metrics]",
+    "supervision>=0.27.0.post1",
+]
